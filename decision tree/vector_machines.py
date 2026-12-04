@@ -64,3 +64,5 @@ print_metrics(metric_h)
 
 abalone_prediction = svm_linear.predict(example_abalone)
 heart_prediction = svm_linear_h.predict(example_heart)
+print(f"SVM linear prediction for abalone dataset {abalone_prediction}")
+print(f"SVM linear prediction for heart dataset {heart_prediction}")
