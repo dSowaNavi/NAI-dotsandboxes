@@ -1,5 +1,11 @@
 from sklearn.model_selection import  GridSearchCV
 
+
+"""
+The grid search function aids in finding the best parameters to use  for a machine learning model. 
+This function iterates over various variables and trains a model using them to determine best possible parameters to use.
+This function was used when choosing parameters for the random forest model.
+"""
 def grid_search(ml_model, X_train, y_train):
 
     param_grid = {

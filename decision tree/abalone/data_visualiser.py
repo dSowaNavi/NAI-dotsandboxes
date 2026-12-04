@@ -2,6 +2,11 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import pandas as pd
 
+"""
+Here we visualise some aspects of the abalone data set.
+First the data is read then we show the ring distribution then correlation between features
+The graphs are stored in /output/abalone
+"""
 
 abalone_data = pd.read_csv('../data/abalone.csv')
 
