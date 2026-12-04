@@ -17,6 +17,7 @@ These data sets can be found here:
 # screenshots
 Decision tree:
 ![example](trees_screenshot.PNG)
+SVM:
 ![example](svm_screenshot.PNG)
 ---
 # Project description
