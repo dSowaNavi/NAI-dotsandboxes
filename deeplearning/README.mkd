@@ -36,7 +36,7 @@ Input layer accepting 784 inputs and 512 neurons
 output layer accepting 512 inputs and 10 outputs
 
 Runtime:
-![example](./output/fashion/fashion_test1.PNG)
+![example](./output/fashion/fashion_test1.png)
 Confusion Matrix:
 ![example](./output/fashion/confusion_matrix_test1.png)
 
@@ -46,10 +46,10 @@ Hidden layer with 216 inputs and 64 neurons
 Hidden layer with 64 inputs and 32 neurons
 Output layer with 32 inputs and 10 outputs
 
-Runtime:
+### Runtime:
 ![example](./output/fashion/fashion_test2.PNG)
-Confusion Matrix:
-![example](./output/fashion/confusion_matrix.PNG)
+### Confusion Matrix:
+![example](./output/fashion/confusion_matrix.png)
 
 The deeper model was slightly more accurate but their performance was comparable.
 
