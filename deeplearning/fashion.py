@@ -10,6 +10,7 @@ import seaborn as sns
 
 
 """
+
 this function contains the implementation of a deep learning model using pytorch
 In this file the model is trained on the FashionMnist dataset provided by zalando in order ot be able to recognise different types of clothes from images
 """
