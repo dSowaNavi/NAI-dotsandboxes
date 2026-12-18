@@ -36,7 +36,7 @@ Input layer accepting 784 inputs and 512 neurons
 output layer accepting 512 inputs and 10 outputs
 
 Runtime:
-![example](./output/fashion/fashion_test1.png)
+![example](./output/fashion/fashion_test1.PNG)
 Confusion Matrix:
 ![example](./output/fashion/confusion_matrix_test1.png)
 
