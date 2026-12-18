@@ -1,0 +1,47 @@
+- naucz drzewo decyzyjne i svm
+- wybierz dwa zbiory
+- pokaz etryki zwiazane z jakoscia klasyfikacji
+- wizualizacja danych
+- Wywołaj klasyfikatory dla przykładowych danych wejściowych. Wywołanie umieść w repozytorium.
+    .predict() dla naszych funkcji
+- Zaprezentuj użycie różnych rodzaj kernel function z różnymi parametrami. Napisać krótkie podsumowanie, jaki wpływa mają na wyniki klasyfikacji. Podsumowanie umieść w repozytorium.
+    - to jest dla svm
+
+
+ C Regularisation
+    controls trust in data,
+
+Name: svm linear 0.1, accuracy: 0.24641148325358853, precision: 0.14062759590527518, recall: 0.24641148325358853, f1: 0.17611634209661914
+Name: svm linear 1, accuracy: 0.26913875598086123, precision: 0.17125014075582543, recall: 0.26913875598086123, f1: 0.20699391968986483
+Name: svm linear 10, accuracy: 0.27751196172248804, precision: 0.22200423078591916, recall: 0.27751196172248804, f1: 0.23887466913163202
+Name: svm rbf 0.1 scale, accuracy: 0.25239234449760767, precision: 0.16399394832556813, recall: 0.25239234449760767, f1: 0.18726743362756562
+Name: svm rbf 1 scale, accuracy: 0.28588516746411485, precision: 0.2263847411980498, recall: 0.28588516746411485, f1: 0.2401583153039336
+Name: svm rbf 1 0.1, accuracy: 0.2535885167464115, precision: 0.16480395309438045, recall: 0.2535885167464115, f1: 0.188775873106842
+Name: svm rbf 1 10, accuracy: 0.29784688995215314, precision: 0.2580153373096831, recall: 0.29784688995215314, f1: 0.2643580622539594
+Name: svm rbf 10 10, accuracy: 0.2894736842105263, precision: 0.2622536832501799, recall: 0.2894736842105263, f1: 0.27068747501725954
+Name: svm poly 1 2, accuracy: 0.2679425837320574, precision: 0.20123379747462894, recall: 0.2679425837320574, f1: 0.216322436123607
+Name: svm poly 1 2, accuracy: 0.2679425837320574, precision: 0.20123379747462894, recall: 0.2679425837320574, f1: 0.216322436123607
+Name: svm poly 1 3, accuracy: 0.26913875598086123, precision: 0.21088814685744264, recall: 0.26913875598086123, f1: 0.21987409351277049
+Name: svm poly 1 4, accuracy: 0.27751196172248804, precision: 0.26208267548154435, recall: 0.27751196172248804, f1: 0.23630136648012606
+Name: svm poly 10 4, accuracy: 0.30023923444976075, precision: 0.29489769383934145, recall: 0.30023923444976075, f1: 0.26687232057924914
+Name: svm sigmoid 1 scale, accuracy: 0.11244019138755981, precision: 0.08320233513868286, recall: 0.11244019138755981, f1: 0.08240663337473147
+Name: svm sigmoid 10 scale, accuracy: 0.15669856459330145, precision: 0.1443841785811303, recall: 0.15669856459330145, f1: 0.13693349434682991
+Name: svm sigmoid 10 0.1, accuracy: 0.23205741626794257, precision: 0.1799684072639751, recall: 0.23205741626794257, f1: 0.18977806179167117
+Name: svm sigmoid 1 0.1, accuracy: 0.2452153110047847, precision: 0.1393609476671131, recall: 0.2452153110047847, f1: 0.17276998966578316
+
+combinations = [
+    {"kernel": "linear","C": 0.1, },
+    {"kernel": "linear","C": 1, },
+    {"kernel": "linear","C": 10, },
+
+    {"kernel" : "rbf", "C": 0.1, "gamma" : "scale" },
+    {"kernel" : "rbf", "C": 1, "gamma" : 0.1 },
+    {"kernel" : "rbf", "C": 10, "gamma" : 10},
+
+    {"kernel": "poly", "C": 1, "degree": 2},
+    {"kernel": "poly", "C": 1, "degree": 3},
+    {"kernel": "poly", "C": 10, "degree": 4},
+
+    {"kernel": "sigmoid", "C": 1, "gamma": "scale"},
+    {"kernel": "sigmoid", "C": 10, "gamma": 0.1}
+]

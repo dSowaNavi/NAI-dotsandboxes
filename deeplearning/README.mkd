@@ -1,0 +1,58 @@
+# Authors s24589 and s31893
+---
+Dependencies:
+Pandas, scilearn, seaborn, pytorch, torchvision
+---
+How to use:
+Each file contains a different implementation of a pytorch deep learning model for datasets:
+- cifar10
+- heart disease dataset
+- FashionMnist
+Run each file to train the model and monitor its performance in console
+
+# description
+In this project we have trained a deep learning model using pytorch framework in order to:
+- recognise animals from a photo
+- recognise different type of clothing
+- predict if a patient has a heart disease
+
+---
+# Test 1
+Comparing deep learning solution to decision tree and a svm
+
+Using the same heart disease dataset the deep machine learning reached such performance:
+![example](./output/heart/metrics.PNG)
+It has obtained a perfect recall score however its accuracy is far lower than that of a decision tree model (0.82%) and svm (0.84%)
+
+Confusion matrix:
+![example](./output/heart/confusion_matrix.PNG)
+
+---
+# test 2
+Training the model on the same dataset but with different size.
+For this experiment we used the FashionMnist dataset
+First we have used a model which has 2 layers:
+Input layer accepting 784 inputs and 512 neurons
+output layer accepting 512 inputs and 10 outputs
+
+Runtime:
+![example](./output/fashion/fashion_test1.PNG)
+Confusion Matrix:
+![example](./output/fashion/confusion_matrix_test1.PNG)
+
+Then we trained a model with four layers:
+Input layer with 784 inputs and 216 outputs
+Hidden layer with 216 inputs and 64 neurons
+Hidden layer with 64 inputs and 32 neurons
+Output layer with 32 inputs and 10 outputs
+
+Runtime:
+![example](./output/fashion/fashion_test2.PNG)
+Confusion Matrix:
+![example](./output/fashion/confusion_matrix.PNG)
+
+The deeper model was slightly more accurate but their performance was comparable.
+
+--
+Runtime image of the cifar 10 model
+![example](./output/cifar10/runtime.PNG)
