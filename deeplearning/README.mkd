@@ -47,7 +47,7 @@ Hidden layer with 64 inputs and 32 neurons
 Output layer with 32 inputs and 10 outputs
 
 ### Runtime:
-![example](./output/fashion/fashion_test2.PNG)
+![example](./output/fashion/fashion_text2.PNG)
 ### Confusion Matrix:
 ![example](./output/fashion/confusion_matrix.png)
 
