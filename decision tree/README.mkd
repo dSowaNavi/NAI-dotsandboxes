@@ -41,6 +41,7 @@ The svm was trained on the abalone dataset and it was scored using the standard 
 ### kernel type: linear
 
 Test results:
+
 Name: svm linear C=0.1, accuracy: 0.24641148325358853, precision: 0.14062759590527518, recall: 0.24641148325358853, f1: 0.17611634209661914
 Name: svm linear C=1, accuracy: 0.26913875598086123, precision: 0.17125014075582543, recall: 0.26913875598086123, f1: 0.20699391968986483
 Name: svm linear C=10, accuracy: 0.27751196172248804, precision: 0.22200423078591916, recall: 0.27751196172248804, f1: 0.23887466913163202
@@ -53,6 +54,7 @@ Best accuracy score: 27.75% with precision of 22% for values C=10
 
 ### kernel type: RBF
 Test results:
+
 Name: svm rbf 0.1 scale, accuracy: 0.25239234449760767, precision: 0.16399394832556813, recall: 0.25239234449760767, f1: 0.18726743362756562
 Name: svm rbf 1 scale, accuracy: 0.28588516746411485, precision: 0.2263847411980498, recall: 0.28588516746411485, f1: 0.2401583153039336
 Name: svm rbf 1 0.1, accuracy: 0.2535885167464115, precision: 0.16480395309438045, recall: 0.2535885167464115, f1: 0.188775873106842
@@ -72,7 +74,8 @@ However best F1 score: 27.07% was achieved c=10, gamma=10
 The accuracy score increases alongside the gamma value. then starts to drop when increased beyond 25.
 
 ### kernel Polynomial
-Test results
+Test results:
+
 Name: svm poly 1 2, accuracy: 0.2679425837320574, precision: 0.20123379747462894, recall: 0.2679425837320574, f1: 0.216322436123607
 Name: svm poly 1 2, accuracy: 0.2679425837320574, precision: 0.20123379747462894, recall: 0.2679425837320574, f1: 0.216322436123607
 Name: svm poly 1 3, accuracy: 0.26913875598086123, precision: 0.21088814685744264, recall: 0.26913875598086123, f1: 0.21987409351277049
@@ -87,6 +90,8 @@ degree=4. Best Accuracy score 30.02%, with Precision 29.49%, and F1-score 26.69%
 Increasing both degree and C values helped increase the accuracy.
 
 ### Kernel Sigmoid
+Test results:
+
 Name: svm sigmoid 1 scale, accuracy: 0.11244019138755981, precision: 0.08320233513868286, recall: 0.11244019138755981, f1: 0.08240663337473147
 Name: svm sigmoid 10 scale, accuracy: 0.15669856459330145, precision: 0.1443841785811303, recall: 0.15669856459330145, f1: 0.13693349434682991
 Name: svm sigmoid 10 0.1, accuracy: 0.23205741626794257, precision: 0.1799684072639751, recall: 0.23205741626794257, f1: 0.18977806179167117
